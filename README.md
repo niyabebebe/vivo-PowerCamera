@@ -1,4 +1,4 @@
-# PowerCamera
+# PowerCamera for vivo X200 Pro（中国版 OriginOS 6）
 
 vivo X200 Pro（中国版 OriginOS 6）で、電源ボタンのダブル押しから純正カメラを開く小さなAndroidアプリです。root・Shizuku・常駐サービスは不要です。
 
